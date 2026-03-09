@@ -1,0 +1,12 @@
+[
+    {"id":1,"name":"Latte Almond","description":"Ngon, béo","price":59000,"quantity":10,"image":"/images/trasua1.png"},
+            {"id":2,"name":"Latte Caramel","description":"Ngon, béo","price":59000,"quantity":10,"image":"/images/espressnong.png"},
+            {"id":3,"name":"Latte Hazelnut","description":"Mô tả 1","price":59000,"quantity":10,"image":"/images/caramelda.png"},
+            {"id":4,"name":"Latte Coconut","description":"Mô tả 1,","price":59000,"quantity":10,"image":"/images/caramel.png"},
+            {"id":5,"name":"Latte Bạc Xỉu","description":"Mô tả 1","price":59000,"quantity":10,"image":"/images/caphenong.png"},
+            {"id":6,"name":"Latte Classi","description":"Mô tả 1","price":59000,"quantity":10,"image":"/images/capheda.png"},
+            {"id":7,"name":"Americano Nóng","description":"Mô tả 1","price":59000,"quantity":10,"image":"/images/caphe.png"},
+            {"id":8,"name":"Cappuccino Nóng","description":"Mô tả 1","price":59000,"quantity":10,"image":"/images/trasua1.png"},
+            {"id":9,"name":"Cappuccino Đá","description":"Mô tả 1","price":59000,"quantity":10,"image":"/images/trasua1.png"},
+            {"id":10,"name":"Caramel Macchiato Nóng","description":"Mô tả 1","price":59000,"quantity":10,"image":"/images/trasua1.png"}
+]
